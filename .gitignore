@@ -1,4 +1,17 @@
-data/cleaned_data_*.parquet
-data/sentiment_data_*.parquet
-data/original_data_*.parquet
-extra_tables_files/
+data/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R / Quarto
+.Rhistory
+.Rproj.user/
+*_cache/
+*_files/
