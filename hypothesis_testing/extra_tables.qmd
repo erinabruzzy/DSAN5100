@@ -9,7 +9,7 @@ library(stringr)
 
 ```{r}
 # load us data 
-us_df <- read_parquet("data/us_data_final.parquet")
+us_df <- read_parquet("data/final/us_data_final.parquet")
 ```
 
 ```{r}

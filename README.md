@@ -23,14 +23,14 @@ The team produced a written report and a slide presentation:
 
 ### Source
 
-The primary source is the [Babel Briefings dataset](https://huggingface.co/datasets/felixludos/babel-briefings), based on news headlines collected through NewsAPI. The source dataset contains more than 4 million headlines from 54 locations, primarily from 2020 and 2021. Headlines originally written in languages other than English were translated by the original dataset authors.
+The primary source is the [Babel Briefings dataset](https://huggingface.co/datasets/felixludos/babel-briefings), which contains more than 4 million news headlines collected through NewsAPI. The data covers 54 locations, primarily from 2020 and 2021.
 
 ### Processing pipeline
 
 1. Download and split the source data into Parquet chunks.
 2. Clean headline text and retain publication date, country, source, and topic-category fields.
 3. Calculate VADER compound sentiment scores and classify headlines as negative, neutral, or positive.
-4. Apply the pretrained DBias/DistilBERT classifier to headlines from the seven analysis countries.
+4. Apply the pretrained DBias/DistilBERT classifier to Argentina, Canada, China, India, Italy, Russia, and the United States.
 5. Explore distributions, cross-country differences, categories, and temporal trends.
 6. Test hypotheses and fit time-series models.
 
@@ -47,7 +47,7 @@ This repository uses VADER for rule-based sentiment scoring and a pretrained DBi
 | `eda.ipynb` | Exploratory data analysis and visualizations |
 | `hypothesis_testing/` | Quarto sources and rendered HTML for hypothesis tests |
 | `time_series/` | Quarto sources and rendered HTML for trend and forecasting analysis |
-| `data/` | Intermediate and final data artifacts used by the analyses |
+| [`data/`](data/README.md) | Processing stages, data sources, and known limitations |
 | `docs/` | Final written report and presentation |
 
 ## Key Findings

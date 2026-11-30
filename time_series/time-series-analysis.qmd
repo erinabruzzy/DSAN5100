@@ -32,13 +32,13 @@ set.seed(42)
 ```{r}
 # Load the data
 
-argentina_df <- read_parquet("data/argentina_data_final.parquet")
-canada_df <- read_parquet("data/canada_data_final.parquet")
-china_df <- read_parquet("data/china_data_final.parquet")
-india_df <- read_parquet("data/india_data_final.parquet")
-italy_df <- read_parquet("data/italy_data_final.parquet")
-russia_df <- read_parquet("data/russia_data_final.parquet")
-us_df <- read_parquet("data/us_data_final.parquet")
+argentina_df <- read_parquet("data/final/argentina_data_final.parquet")
+canada_df <- read_parquet("data/final/canada_data_final.parquet")
+china_df <- read_parquet("data/final/china_data_final.parquet")
+india_df <- read_parquet("data/final/india_data_final.parquet")
+italy_df <- read_parquet("data/final/italy_data_final.parquet")
+russia_df <- read_parquet("data/final/russia_data_final.parquet")
+us_df <- read_parquet("data/final/us_data_final.parquet")
 
 
 head(us_df)

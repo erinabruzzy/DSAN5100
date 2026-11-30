@@ -15,7 +15,7 @@ split_size = 700000
 for i in range(0, len(subset), split_size):
     print(f"Processing chunk {i//split_size}...")
     chunk = subset.select(range(i, min(i + split_size, len(subset))))
-    chunk.to_parquet(f"data/original_data_{i//split_size}.parquet")
+    chunk.to_parquet(f"data/raw/original_data_{i//split_size}.parquet")
     print(f"Finished and saved chunk {i//split_size}!")
 
 

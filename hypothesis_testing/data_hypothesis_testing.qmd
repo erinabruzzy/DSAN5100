@@ -20,37 +20,37 @@ options(arrow.skip_nul = TRUE)
 
 Reading in Data by Country
 ```{r}
-df_america <- read_parquet('data/us_data_final.parquet')
+df_america <- read_parquet('data/final/us_data_final.parquet')
 head(df_america)
 ```
 
 ```{r}
-df_china <- read_parquet('data/china_data_final.parquet')
+df_china <- read_parquet('data/final/china_data_final.parquet')
 head(df_china)
 ```
 
 ```{r}
-df_russia <- read_parquet('data/russia_data_final.parquet')
+df_russia <- read_parquet('data/final/russia_data_final.parquet')
 head(df_russia)
 ```
 
 ```{r}
-df_argentina <- read_parquet('data/argentina_data_final.parquet')
+df_argentina <- read_parquet('data/final/argentina_data_final.parquet')
 head(df_argentina)
 ```
 
 ```{r}
-df_india <- read_parquet('data/india_data_final.parquet')
+df_india <- read_parquet('data/final/india_data_final.parquet')
 head(df_india)
 ```
 
 ```{r}
-df_italy <- read_parquet('data/italy_data_final.parquet')
+df_italy <- read_parquet('data/final/italy_data_final.parquet')
 head(df_italy)
 ```
 
 ```{r}
-df_canada <- read_parquet('data/canada_data_final.parquet')
+df_canada <- read_parquet('data/final/canada_data_final.parquet')
 head(df_canada)
 ```
 
@@ -183,11 +183,11 @@ Significant US Health Articles:
  Health US: Health Russian
 
 ```{r}
-file_content <- readLines("data/Tukey_HSD_p_values.txt")
+file_content <- readLines("data/supplementary/Tukey_HSD_p_values.txt")
 head(file_content, 50)
 
 
-lines <- readLines("data/Tukey_HSD_p_values.txt")
+lines <- readLines("data/supplementary/Tukey_HSD_p_values.txt")
 cat("Total lines in file:", length(lines), "\n")
 
 comparisons <- character(length(lines))
